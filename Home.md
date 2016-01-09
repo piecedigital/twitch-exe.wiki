@@ -35,6 +35,17 @@ I wouldn't say that I pursued any particular style of coding, but the closest th
 
 ***
 
+## Wiki Directory
+
+* [Server.js](https://github.com/piecedigital/twitch-exe/wiki/Server)
+* [Main.js](https://github.com/piecedigital/twitch-exe/wiki/Main)
+* [Tutopop.js](https://github.com/piecedigital/twitch-exe/wiki/Tutopop)
+* [Handle-Data.js](https://github.com/piecedigital/twitch-exe/wiki/Handle-Data)
+* [React-Views.js](https://github.com/piecedigital/twitch-exe/wiki/React-Views)
+* [Index.html](https://github.com/piecedigital/twitch-exe/wiki/Index)
+
+***
+
 # Thanks for viewing! :)
 ### Checkout my links below
 
